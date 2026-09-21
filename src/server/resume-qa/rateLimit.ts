@@ -70,7 +70,11 @@ const createRateLimitStore = async (): Promise<RateLimitStore | null> => {
     // Command failures are handled by checkResumeQaRateLimit; avoid logging connection strings.
   });
   // Before connect(), so a hung handshake can still be torn down.
-  destroyActiveClient = () => redis.destroy();
+  destroyActiveClient = () => {
+    if (redis.isOpen) {
+      redis.destroy();
+    }
+  };
   await redis.connect();
 
   return {
@@ -279,10 +283,16 @@ export const checkResumeQaRateLimit = async (
       'Redis rate limit check'
     );
   } catch (error) {
+    const destroyClient = destroyActiveClient;
     storePromise = null;
-    destroyActiveClient?.();
     destroyActiveClient = null;
     redisCircuitOpenUntilMs = Date.now() + REDIS_CIRCUIT_OPEN_MS;
+
+    try {
+      destroyClient?.();
+    } catch {
+      // Cleanup must not prevent the degraded-mode alert or fallback rate limit.
+    }
 
     await notifyResumeQaDegraded(error instanceof Error ? error.message : 'Unknown Redis error.');
 
