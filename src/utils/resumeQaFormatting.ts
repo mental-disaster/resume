@@ -7,7 +7,7 @@ const INLINE_ORDERED_LIST_MARKER_PATTERN = new RegExp(
   'gi'
 );
 const ORPHAN_LIST_MARKER_BLOCK_PATTERN = new RegExp(
-  `(^|\\n)\\s*(${LIST_MARKER_SOURCE})\\s*(?:\\n\\s*)+(?!${LIST_MARKER_SOURCE}(?:\\s|$))([^\\n]+)`,
+  `(^|\\n)\\s*(${LIST_MARKER_SOURCE})[^\\S\\n]*\\n\\s*(?!${LIST_MARKER_SOURCE}(?:\\s|$))([^\\n]+)`,
   'gi'
 );
 const LIST_ITEM_PATTERN = new RegExp(`^(${LIST_MARKER_SOURCE})\\s+(.+)$`, 'i');
