@@ -1,4 +1,4 @@
-import { careerCompany, careerProjects } from '@/data/career/core';
+import { careerCompanies, careerProjects } from '@/data/career/core';
 import { Project } from '@/data/projects';
 import { IconBrowser } from '@tabler/icons-react';
 
@@ -13,13 +13,15 @@ export interface Experience {
   keywords: string[];
 }
 
-export const experience: Experience[] = [
-  {
-    company: careerCompany.company,
-    position: careerCompany.position,
-    startedAt: careerCompany.startedAt,
-    icon: IconBrowser,
-    projects: careerProjects.map(project => ({
+export const experience: Experience[] = careerCompanies.map(company => ({
+  company: company.company,
+  position: company.position,
+  startedAt: company.startedAt,
+  ...(company.endedAt ? { endedAt: company.endedAt } : {}),
+  icon: IconBrowser,
+  projects: careerProjects
+    .filter(project => project.companyId === company.id)
+    .map(project => ({
       title: project.title,
       description: project.resumeDescription,
       tech: project.resumeTech,
@@ -29,6 +31,5 @@ export const experience: Experience[] = [
       details: project.details,
       achievements: project.achievements,
     })),
-    keywords: careerCompany.keywords,
-  },
-];
+  keywords: company.keywords,
+}));
