@@ -33,7 +33,7 @@ export default function About() {
               {...reveal({ x: -20, y: 0, delay: 0.4 })}
               className="bg-light/30 p-4 rounded-lg"
             >
-              <h3 className="font-semibold mb-2">교육</h3>
+              <h3 className="font-semibold mb-2">학력</h3>
               <p className="text-grey">{aboutData.education.degree}</p>
               <p className="text-grey text-sm">
                 {aboutData.education.school}, {aboutData.education.period}

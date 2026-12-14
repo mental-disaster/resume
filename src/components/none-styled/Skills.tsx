@@ -4,7 +4,7 @@ import { SECTION_TITLE_CLASS } from '@/components/none-styled/styles';
 export default function Skills() {
   return (
     <section>
-      <h3 className={SECTION_TITLE_CLASS}>기술스택</h3>
+      <h3 className={SECTION_TITLE_CLASS}>기술 스택</h3>
       <dl className="space-y-2 text-base print:text-sm">
         {skills.map((skill, index) => (
           <div key={index} className="grid gap-1 sm:grid-cols-[7rem_1fr] sm:gap-4">

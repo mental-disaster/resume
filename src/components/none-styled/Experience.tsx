@@ -5,7 +5,7 @@ import { SECTION_TITLE_LOOSE_CLASS } from '@/components/none-styled/styles';
 export default function Experience() {
   return (
     <section>
-      <h3 className={SECTION_TITLE_LOOSE_CLASS}>경력사항</h3>
+      <h3 className={SECTION_TITLE_LOOSE_CLASS}>경력 사항</h3>
       {experience.map((exp, index) => (
         <article key={index} className="mt-10 first-of-type:mt-0 print:mt-0">
           <div className="mb-5 grid gap-1 print:break-after-avoid sm:grid-cols-[1fr_auto] sm:items-start sm:gap-4">

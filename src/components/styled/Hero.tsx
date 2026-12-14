@@ -61,7 +61,7 @@ export default function Hero() {
             href="#experience"
             className="border-2 border-white px-6 py-3 rounded-full hover:bg-white hover:text-primary transition"
           >
-            경력사항 보기
+            경력 사항 보기
           </a>
         </motion.div>
       </motion.div>

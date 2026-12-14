@@ -39,7 +39,7 @@ export const ExperienceCard = ({ exp, now }: { exp: Experience; now?: Date | nul
         <div className="absolute rounded-xl inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center">
           <Image
             src={'/images/tedious_and_pedantic.png'}
-            alt={'지루하고 현학적임'}
+            alt=""
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             className="opacity-20"
@@ -51,9 +51,7 @@ export const ExperienceCard = ({ exp, now }: { exp: Experience; now?: Date | nul
                 '-1px -1px 0 #106FC7, 1px -1px 0 #106FC7, -1px 1px 0 #106FC7, 1px 1px 0 #106FC7',
             }}
           >
-            지루하고 현학적인
-            <br />
-            상세보기
+            경력 상세 보기
           </span>
         </div>
 
@@ -63,7 +61,7 @@ export const ExperienceCard = ({ exp, now }: { exp: Experience; now?: Date | nul
           </div>
           <h3 className="text-2xl font-bold mb-2 flex flex-wrap gap-y-1 items-center">
             {exp.company}
-            {exp.endedAt ? '' : <PrimaryBadge className="ml-1" label={'재직중'} />}
+            {exp.endedAt ? '' : <PrimaryBadge className="ml-1" label="재직 중" />}
             {duration && <SuccessBadge className="ml-1 text-dark" label={duration} />}
           </h3>
           <p className="text-dark text-lg font-semibold mb-2">{exp.position}</p>

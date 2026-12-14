@@ -1,4 +1,4 @@
-import { IconBrandGithub, IconBrandVimeo } from '@tabler/icons-react';
+import { IconBrandGithub } from '@tabler/icons-react';
 
 export interface SocialLink {
   label: string;
@@ -24,11 +24,6 @@ export const contactData: ContactInfo = {
       label: 'GitHub',
       icon: IconBrandGithub,
       url: 'https://github.com/mental-disaster',
-    },
-    {
-      label: 'Velog',
-      icon: IconBrandVimeo,
-      url: 'https://velog.io/@dummy618234/posts',
     },
   ],
 };

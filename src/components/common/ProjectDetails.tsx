@@ -20,7 +20,7 @@ export function ProjectDetails({ project, heading: Heading }: ProjectDetailsProp
           )}
         </div>
         <span className="text-sm print:text-xs text-slate-500 sm:text-right">
-          {project.startedAt} - {project.endedAt || '진행중'}
+          {project.startedAt} - {project.endedAt || '현재'}
         </span>
       </div>
 

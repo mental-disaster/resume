@@ -111,7 +111,7 @@ export const ExperienceModal = ({
         <div className="px-6 pb-6 overflow-y-auto flex-1">
           <p className="text-dark text-lg font-semibold mb-2 flex flex-wrap items-center gap-y-1">
             {exp.position}
-            {exp.endedAt ? '' : <PrimaryBadge className="ml-1" label={'재직중'} />}
+            {exp.endedAt ? '' : <PrimaryBadge className="ml-1" label="재직 중" />}
             {duration && <SuccessBadge className="ml-1" label={duration} />}
           </p>
           <p className="text-grey mb-4">
