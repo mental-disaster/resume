@@ -18,28 +18,12 @@
       "period": "2018-2022"
     },
     "experience": {
-      "position": "백엔드 개발자",
-      "company": "헬스커넥트",
-      "period": "2026-현재"
+      "position": "풀스택 개발자",
+      "company": "프람트테크놀로지",
+      "period": "2022-현재"
     }
   },
   "companies": [
-    {
-      "id": "company.2026-02",
-      "company": "헬스커넥트",
-      "position": "대리",
-      "startedAt": "2026.02",
-      "endedAt": null,
-      "keywords": [
-        "Spring Boot",
-        "Spring",
-        "MyBatis",
-        "Next.js",
-        "PostgreSQL",
-        "Redis",
-        "Java"
-      ]
-    },
     {
       "id": "company.2022-04",
       "company": "프람트테크놀로지",
@@ -53,257 +37,10 @@
         "RDB",
         "Docker",
         "Git"
-      ],
-      "endedAt": "2026.01"
+      ]
     }
   ],
   "projects": [
-    {
-      "id": "project.loop-2-api",
-      "title": "인바이츠루프 2.0 API 서버 개발",
-      "visibility": "featured",
-      "sourceType": "resume",
-      "resumePlacement": "summary_visible",
-      "category": "work-project",
-      "kind": "글로벌 건강 관리 서비스, API 서버",
-      "keywords": [
-        "가족 공유",
-        "본인인증",
-        "개인정보 암호화",
-        "회원 탈퇴",
-        "실패 건 재처리"
-      ],
-      "details": [
-        "가족 초대·목록 화면에서 닉네임만으로는 상대를 구분하기 어려워, 본인인증을 거친 실명만 표시하고 인증 정보가 없으면 이름을 비워 두도록 구현했습니다.",
-        "회원 탈퇴 처리에 실패하면 재시도할 수단이 없어, 탈퇴 요청 접수와 처리를 분리하고 일괄 처리 작업이 실행될 때 실패한 요청을 모아 다시 처리하도록 구현했습니다."
-      ],
-      "summary": "해외 이용자를 위한 건강 관리 앱의 API 서버를 개발 중이며, 가족 정보 조회와 회원 탈퇴 처리, 개인정보 암호화 모듈 구현을 맡았습니다.",
-      "resumeDescription": "해외 이용자용 건강 관리 앱의 회원·가족 정보 처리 기능 개발 중",
-      "achievements": [
-        "가족 수와 관계없이 실명 복호화를 위한 원격 호출은 조회 요청당 1회"
-      ],
-      "skills": [
-        "Spring Boot",
-        "PostgreSQL",
-        "Redis",
-        "Keycloak",
-        "OpenBao"
-      ],
-      "period": "2026.10 - 현재",
-      "startDate": "2026-10",
-      "endDate": null,
-      "role": "백엔드 개발",
-      "countsAsCareerPeriod": true,
-      "resumeTech": [
-        "Spring Boot",
-        "PostgreSQL",
-        "Redis",
-        "Keycloak",
-        "OpenBao"
-      ],
-      "resumeRole": "백엔드 개발",
-      "companyId": "company.2026-02"
-    },
-    {
-      "id": "project.mall-integration",
-      "title": "카페24 자사몰 연동",
-      "visibility": "featured",
-      "sourceType": "resume",
-      "resumePlacement": "summary_visible",
-      "category": "work-project",
-      "kind": "전자상거래, 외부 쇼핑몰 연동",
-      "keywords": [
-        "포인트 전환",
-        "중복 지급 방지",
-        "계정 자동 연동",
-        "계정 탈취 방지",
-        "정산 데이터 수집 자동화"
-      ],
-      "details": [
-        "결제대행사를 통한 제휴 결제가 불가능해 주문서에서 앱 포인트를 적립금으로 즉시 전환하는 방식을 택했습니다. 중복 요청은 한 번만 처리하고 전환 실패 시 차감한 포인트를 복원해 이중 지급과 포인트 유실을 막았습니다.",
-        "탈퇴한 회원의 ID로 가입한 사람이 기존 계정을 가로챌 위험이 있어, 카페24에 장애가 발생해도 쇼핑몰 진입 전에 탈퇴 계정의 접근을 차단하도록 구현했습니다."
-      ],
-      "summary": "앱 회원이 자사몰에서 앱 포인트로 상품을 구매할 수 있도록 적립금 전환과 정산용 주문 수집 기능을 구현했습니다. 회원번호로 앱과 자사몰 계정을 연결하는 부분을 맡아 동료와 자동 로그인 기능을 공동 개발했습니다.",
-      "resumeDescription": "앱 회원이 포인트로 쇼핑할 수 있도록 구매·정산 지원 기능 개발",
-      "achievements": [
-        "과제 확정 후 영업일 12일 만에 예정된 통합 릴리스에 맞춰 운영 반영",
-        "릴리스 후 10주간 결함과 장애 0건"
-      ],
-      "skills": [
-        "Spring Boot",
-        "MyBatis",
-        "Next.js",
-        "PostgreSQL",
-        "Java",
-        "TypeScript"
-      ],
-      "period": "2026.08 - 2026.09",
-      "startDate": "2026-08",
-      "endDate": "2026-09",
-      "role": "백엔드 개발",
-      "countsAsCareerPeriod": true,
-      "resumeTech": [
-        "Spring Boot",
-        "MyBatis",
-        "Next.js",
-        "PostgreSQL",
-        "Java"
-      ],
-      "resumeRole": "백엔드 개발",
-      "companyId": "company.2026-02"
-    },
-    {
-      "id": "project.survey-upgrade",
-      "title": "상급종합병원 전자문진 시스템 고도화",
-      "visibility": "featured",
-      "sourceType": "resume",
-      "resumePlacement": "summary_visible",
-      "category": "work-project",
-      "kind": "의료 서비스, 모바일 문진, 병원정보시스템 연동",
-      "keywords": [
-        "전자문진",
-        "검진 예약 연동",
-        "미응답 환자 관리",
-        "중복 발송 방지",
-        "모바일 접근성"
-      ],
-      "details": [
-        "검진 예약일을 바꾸면 문진이 목록에서 사라져, 로그인 시 작성 상태를 유지한 채 예약 정보만 갱신해 환자가 기존 문진을 새 검진일로 제출할 수 있게 했습니다.",
-        "접속 이력이 없는 검진 환자가 미응답 목록에서 빠져, 기존 안내 문자 발송 시 검진 예약자를 문진 대상으로 등록해 의료진이 이들에게도 안내를 바로 다시 보낼 수 있게 했습니다.",
-        "문진 작성 화면에서만 가능하던 확대 기능을 접속 경로별로 설정해, 원내 무인 단말기의 확대 제한은 유지하고 앱 이용자는 문진 전 과정에서 화면을 확대할 수 있게 했습니다."
-      ],
-      "summary": "환자가 검진·외래 전에 모바일로 문진을 작성하고 의료진이 응답을 확인하는 시스템의 개선 기능을 개발 중입니다. 검진 예약 변경 연동과 미응답 환자 관리, 환자 화면 개선을 담당했습니다.",
-      "resumeDescription": "환자가 진료 전 작성한 문진을 의료진이 확인하는 서비스의 예약 연동과 응답 관리 기능 개발 중",
-      "achievements": [
-        "의료진이 같은 환자의 문진을 여러 건 선택해도 안내는 1회만 발송"
-      ],
-      "skills": [
-        "Spring",
-        "MyBatis",
-        "AngularJS",
-        "JSP",
-        "jQuery",
-        "Oracle",
-        "Java",
-        "Docker",
-        "Maven"
-      ],
-      "period": "2026.03 - 현재",
-      "startDate": "2026-03",
-      "endDate": null,
-      "role": "백엔드 개발",
-      "countsAsCareerPeriod": true,
-      "resumeTech": [
-        "Spring",
-        "MyBatis",
-        "AngularJS",
-        "Oracle",
-        "Java"
-      ],
-      "resumeRole": "백엔드 개발",
-      "companyId": "company.2026-02"
-    },
-    {
-      "id": "project.loop-1-app",
-      "title": "인바이츠루프 1.x 앱·관리자 개선",
-      "visibility": "featured",
-      "sourceType": "resume",
-      "resumePlacement": "summary_visible",
-      "category": "work-project",
-      "kind": "사용자 앱, 관리자 화면, 성능 개선",
-      "keywords": [
-        "비동기 처리",
-        "푸시 알림",
-        "이미지 사전 생성",
-        "응답 지연 개선",
-        "검색 상태 관리"
-      ],
-      "details": [
-        "좋아요와 댓글 처리를 지연시키던 푸시 발송을 비동기로 전환하면서, 발송 기록이 저장된 뒤에 푸시 서버를 호출하도록 바꿔 간헐적인 알림 누락을 해결했습니다.",
-        "생활문진 유형카드를 내려받을 때 화면 캡처와 업로드로 대기가 길어져, 서버에서 이미지를 미리 생성하고 생성에 실패해도 기존 방식으로 내려받을 수 있게 했습니다.",
-        "관리자 목록 화면 16개에서 따로 관리하던 검색 조건·페이지·정렬을 URL에 담도록 통일해, 뒤로 가거나 새로고침해도 검색 상태가 유지되고 검색 결과를 공유할 수 있게 했습니다."
-      ],
-      "summary": "포인트몰·커뮤니티·생활문진을 제공하는 서비스에서 사용자 앱의 응답 지연을 줄이고 관리자 화면의 목록 검색 방식을 통일했습니다.",
-      "resumeDescription": "생활문진·커뮤니티 이용자의 대기 시간 단축과 운영자의 목록 검색 편의 개선",
-      "achievements": [
-        "커뮤니티 좋아요·댓글 처리: 2초 이상 대기 → 즉시 응답",
-        "생활문진 유형카드 다운로드: 평균 3초(저사양 기기 최대 15초) 대기 → 즉시 다운로드"
-      ],
-      "skills": [
-        "Spring Boot",
-        "MyBatis",
-        "Next.js",
-        "React",
-        "PostgreSQL",
-        "Java",
-        "TypeScript"
-      ],
-      "period": "2026.02 - 2026.06",
-      "startDate": "2026-02",
-      "endDate": "2026-06",
-      "role": "백엔드 개발",
-      "countsAsCareerPeriod": true,
-      "resumeTech": [
-        "Spring Boot",
-        "MyBatis",
-        "Next.js",
-        "React",
-        "PostgreSQL"
-      ],
-      "resumeRole": "백엔드 개발",
-      "companyId": "company.2026-02"
-    },
-    {
-      "id": "project.shared-data-api",
-      "title": "원천 데이터 공용 API 서버 구축·운영",
-      "visibility": "featured",
-      "sourceType": "resume",
-      "resumePlacement": "summary_visible",
-      "category": "work-project",
-      "kind": "백엔드 개발, 데이터 연동, 서비스 운영",
-      "keywords": [
-        "생활습관 데이터",
-        "데이터 연동",
-        "요구사항 분석",
-        "하위 호환성",
-        "장애 원인 분석",
-        "메모리 누수"
-      ],
-      "details": [
-        "의료진용 웹의 데이터 요구사항이 모호해 14개 영역별로 원천 데이터 유무와 기존 API 재사용 가능성을 따져 새로 개발할 API를 3종으로 줄였습니다.",
-        "다른 팀이 운영하던 API를 공용 서버로 통합하면서 호환성에 영향을 주는 수정은 제외해, 기존 서비스가 코드 변경 없이 API 21종을 계속 사용할 수 있게 했습니다."
-      ],
-      "summary": "앱과 운영자·의료진용 웹이 각자 필요한 형태로 생활습관 데이터를 조회할 수 있도록 공용 API 서버를 구축했습니다. 기존 API 이관과 의료진용 통계 기준 조율, 운영 장애 대응을 맡았습니다.",
-      "resumeDescription": "앱 이용자와 의료진이 생활습관 기록을 확인하는 서비스의 데이터 연동과 운영 안정화",
-      "achievements": [
-        "약 10개월간 앱과 운영자·의료진용 웹에 공용 API 79종 제공"
-      ],
-      "skills": [
-        "NestJS",
-        "PostgreSQL",
-        "Redis",
-        "Python",
-        "Vault",
-        "Kubernetes",
-        "Jest",
-        "Swagger",
-        "MCP"
-      ],
-      "period": "2026.02 - 현재",
-      "startDate": "2026-02",
-      "endDate": null,
-      "role": "백엔드 개발",
-      "countsAsCareerPeriod": true,
-      "resumeTech": [
-        "NestJS",
-        "PostgreSQL",
-        "Redis",
-        "Jest",
-        "Swagger"
-      ],
-      "resumeRole": "백엔드 개발",
-      "companyId": "company.2026-02"
-    },
     {
       "id": "project.integrity-portal",
       "title": "청렴포털 서비스 안정화 및 운영 고도화",
@@ -348,9 +85,9 @@
         "PL",
         "SR 자동화"
       ],
-      "period": "2024.12 - 2026.01",
+      "period": "2024.12 - 현재",
       "startDate": "2024-12",
-      "endDate": "2026-01",
+      "endDate": null,
       "resumeRole": "운영 개발자 → PL",
       "role": "운영 개발자, PL",
       "countsAsCareerPeriod": true,
