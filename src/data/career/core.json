@@ -2,15 +2,16 @@
   "profile": {
     "title": "About Me",
     "description": [
-      "안녕하세요. Java/Spring 기반 서버 개발자 임경훈입니다.",
+      "안녕하세요. Java와 Spring을 주로 사용하는 백엔드 개발자 임경훈입니다.",
+      "헬스커넥트에서 건강 관리 앱과 의료진용 웹이 함께 사용하는 API 서버를 구축했습니다. 현재는 전자문진 시스템을 개선하고 해외 이용자를 위한 건강 관리 앱의 API를 개발하고 있습니다.",
       "DB 성능 최적화, 운영 자동화, 데이터 파이프라인 구축에 강점을 가지고 있습니다.\n      쿼리 성능 개선, 대규모 초기 데이터 처리, 운영 확인 업무 자동화, 보안 취약점 제거 등 서비스 안정성과 구조적 개선에 집중해 왔습니다.",
       "PL 역할을 수행하며 일정과 리스크를 관리하고, 이해관계자와 조율하며 프로젝트를 마무리한 경험이 있습니다.\n      문제를 단순히 구현 단위로 보지 않고 운영, 데이터 품질, 성능, 유지보수성을 함께 고려하려 합니다.",
       "설계는 유행보다 맥락을 따라야 한다고 생각합니다.\n      오버엔지니어링을 피하고, 지금 필요한 만큼 단순하게 시작하되 언제든 확장할 수 있는 구조를 지향합니다.",
       "일상에서 마주치는 불편함도 개발자의 시선으로 해결하려 합니다.\n      반복 작업을 스크립트나 확장 프로그램으로 자동화하고, 개인 프로젝트를 통해 필요한 기술을 직접 실험합니다."
     ],
     "strengths": [
-      "공공 시스템 구축·운영과 PL 경험을 가진 Java, Spring 기반 백엔드/풀스택 개발자입니다.",
-      "핵심역량\n        - DB·쿼리 성능 최적화 및 보안 강화\n        - 레거시 시스템 리팩토링과 구조 단순화\n        - 대규모 ETL·데이터 표준화 파이프라인 구축\n        - 운영 자동화 및 서비스 안정화\n        - 프로젝트 리딩 및 일정·리스크 관리"
+      "Java와 Spring을 중심으로 헬스케어 서비스와 공공 시스템을 개발·운영해 온 백엔드/풀스택 개발자입니다. 공공 시스템 운영 프로젝트에서는 PL로 일정과 리스크를 관리했습니다.",
+      "핵심역량\n        - 공용 API 구축·운영과 외부 서비스 연동\n        - DB·쿼리 성능 최적화 및 보안 강화\n        - 레거시 시스템 리팩토링과 구조 단순화\n        - 대규모 ETL·데이터 표준화 파이프라인 구축\n        - 운영 자동화 및 서비스 안정화\n        - 프로젝트 리딩 및 일정·리스크 관리"
     ],
     "education": {
       "degree": "컴퓨터공학 학사 졸업",
@@ -33,6 +34,7 @@
       "keywords": [
         "Spring Boot",
         "Spring",
+        "NestJS",
         "MyBatis",
         "Next.js",
         "PostgreSQL",
@@ -58,6 +60,59 @@
     }
   ],
   "projects": [
+    {
+      "id": "project.survey-upgrade",
+      "title": "상급종합병원 전자문진 시스템 고도화",
+      "visibility": "featured",
+      "sourceType": "resume",
+      "resumePlacement": "summary_visible",
+      "category": "work-project",
+      "kind": "의료 서비스, 모바일 문진, 병원정보시스템 연동",
+      "keywords": [
+        "전자문진",
+        "모의 데이터",
+        "사전 개발 환경 구축",
+        "1차 배포 기능 단독 개발",
+        "검진 예약 연동",
+        "미응답 환자 관리",
+        "모바일 접근성"
+      ],
+      "details": [
+        "검진일이 변경되면 기존 문진이 목록에서 사라지는 문제를 해결했습니다. 로그인 시 예약 정보만 갱신해 환자가 작성한 문진을 새 검진일에 맞춰 제출할 수 있도록 했습니다.",
+        "최초 안내 문자 발송 시 검진 예약자를 문진 대상자로 등록하도록 변경했습니다. 의료진은 시스템에 접속한 적이 없는 환자도 미응답 목록에서 확인하고 안내 문자를 재발송할 수 있습니다.",
+        "접속 경로별로 화면 확대 설정을 분리해 모바일 앱에서는 문진 전 과정에서 화면을 확대할 수 있도록 하고, 원내 무인 단말기에서는 기존 제한을 유지했습니다."
+      ],
+      "summary": "환자가 진료 전에 모바일로 문진을 작성하고 의료진이 응답을 확인하는 전자문진 시스템에서 검진 예약 연동, 미응답 환자 관리 및 모바일 접근성 개선을 담당했습니다.",
+      "resumeDescription": "모바일 문진과 검진 예약 정보 연동, 의료진의 미응답 환자 관리 기능 및 환자 화면 접근성 개선",
+      "achievements": [
+        "DB 접근 권한과 스키마 정보가 없는 상태에서 소스 코드를 분석해 모의 데이터로 시스템 구동을 사전에 검증했습니다. 이를 통해 요구사항 접수 즉시 개발에 착수해 1차 배포 대상 기능을 1주 만에 단독으로 구현했습니다."
+      ],
+      "skills": [
+        "Spring",
+        "MyBatis",
+        "AngularJS",
+        "JSP",
+        "jQuery",
+        "Oracle",
+        "Java",
+        "Docker",
+        "Maven"
+      ],
+      "period": "2026.11 - 현재",
+      "startDate": "2026-11",
+      "endDate": null,
+      "role": "백엔드 개발",
+      "countsAsCareerPeriod": true,
+      "resumeTech": [
+        "Spring",
+        "MyBatis",
+        "AngularJS",
+        "Oracle",
+        "Java"
+      ],
+      "resumeRole": "백엔드 개발",
+      "companyId": "company.2026-02"
+    },
     {
       "id": "project.loop-2-api",
       "title": "인바이츠루프 2.0 API 서버 개발",
@@ -147,57 +202,6 @@
         "MyBatis",
         "Next.js",
         "PostgreSQL",
-        "Java"
-      ],
-      "resumeRole": "백엔드 개발",
-      "companyId": "company.2026-02"
-    },
-    {
-      "id": "project.survey-upgrade",
-      "title": "상급종합병원 전자문진 시스템 고도화",
-      "visibility": "featured",
-      "sourceType": "resume",
-      "resumePlacement": "summary_visible",
-      "category": "work-project",
-      "kind": "의료 서비스, 모바일 문진, 병원정보시스템 연동",
-      "keywords": [
-        "전자문진",
-        "검진 예약 연동",
-        "미응답 환자 관리",
-        "중복 발송 방지",
-        "모바일 접근성"
-      ],
-      "details": [
-        "검진 예약일을 바꾸면 문진이 목록에서 사라져, 로그인 시 작성 상태를 유지한 채 예약 정보만 갱신해 환자가 기존 문진을 새 검진일로 제출할 수 있게 했습니다.",
-        "접속 이력이 없는 검진 환자가 미응답 목록에서 빠져, 기존 안내 문자 발송 시 검진 예약자를 문진 대상으로 등록해 의료진이 이들에게도 안내를 바로 다시 보낼 수 있게 했습니다.",
-        "문진 작성 화면에서만 가능하던 확대 기능을 접속 경로별로 설정해, 원내 무인 단말기의 확대 제한은 유지하고 앱 이용자는 문진 전 과정에서 화면을 확대할 수 있게 했습니다."
-      ],
-      "summary": "환자가 검진·외래 전에 모바일로 문진을 작성하고 의료진이 응답을 확인하는 시스템의 개선 기능을 개발 중입니다. 검진 예약 변경 연동과 미응답 환자 관리, 환자 화면 개선을 담당했습니다.",
-      "resumeDescription": "환자가 진료 전 작성한 문진을 의료진이 확인하는 서비스의 예약 연동과 응답 관리 기능 개발 중",
-      "achievements": [
-        "의료진이 같은 환자의 문진을 여러 건 선택해도 안내는 1회만 발송"
-      ],
-      "skills": [
-        "Spring",
-        "MyBatis",
-        "AngularJS",
-        "JSP",
-        "jQuery",
-        "Oracle",
-        "Java",
-        "Docker",
-        "Maven"
-      ],
-      "period": "2026.03 - 현재",
-      "startDate": "2026-03",
-      "endDate": null,
-      "role": "백엔드 개발",
-      "countsAsCareerPeriod": true,
-      "resumeTech": [
-        "Spring",
-        "MyBatis",
-        "AngularJS",
-        "Oracle",
         "Java"
       ],
       "resumeRole": "백엔드 개발",
@@ -443,7 +447,7 @@
         "Thymeleaf",
         "Bootstrap",
         "Tibero",
-        "SASS"
+        "Sass"
       ],
       "keywords": [
         "레거시 개선",
@@ -664,21 +668,32 @@
       "category": "frontend",
       "tech": [
         "TypeScript",
-        "React"
+        "React",
+        "Next.js"
       ]
     },
     {
       "category": "backend",
       "tech": [
         "Java",
-        "Spring Boot"
+        "Spring Boot",
+        "MyBatis",
+        "NestJS"
+      ]
+    },
+    {
+      "category": "database",
+      "tech": [
+        "PostgreSQL",
+        "Redis"
       ]
     },
     {
       "category": "devops",
       "tech": [
         "Git",
-        "Docker"
+        "Docker",
+        "Jenkins"
       ]
     }
   ]

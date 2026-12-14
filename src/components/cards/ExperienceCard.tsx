@@ -61,16 +61,16 @@ export const ExperienceCard = ({ exp, now }: { exp: Experience; now?: Date | nul
           <div className="text-4xl mb-4">
             <Icon className="w-10 h-10 text-primary" />
           </div>
-          <h3 className="text-2xl font-bold mb-2 flex items-center">
+          <h3 className="text-2xl font-bold mb-2 flex flex-wrap gap-y-1 items-center">
             {exp.company}
             {exp.endedAt ? '' : <PrimaryBadge className="ml-1" label={'재직중'} />}
             {duration && <SuccessBadge className="ml-1 text-dark" label={duration} />}
           </h3>
           <p className="text-dark text-lg font-semibold mb-2">{exp.position}</p>
-          <p className="text-grey/50 mb-4">
+          <p className="text-grey mb-4">
             {exp.startedAt} - {exp.endedAt ? exp.endedAt : '현재'}
           </p>
-          <p className="leading-relaxed">{exp.description}</p>
+          {exp.description && <p className="leading-relaxed">{exp.description}</p>}
         </div>
       </motion.div>
 

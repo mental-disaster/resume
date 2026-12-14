@@ -17,6 +17,7 @@ export default function Contact() {
               <a
                 key={index}
                 href={social.url}
+                aria-label={social.label}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-grey"

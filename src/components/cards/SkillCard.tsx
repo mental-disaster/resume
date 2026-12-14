@@ -25,7 +25,7 @@ export function SkillCard({ skill }: { skill: Skill }) {
             initial={{ opacity: 0, scale: 0 }}
             animate={isInView ? { opacity: 1, scale: 1 } : undefined}
             transition={{ duration: 0.3 }}
-            className="bg-white px-4 py-2 rounded-full text-xs font-medium shadow-sm hover:shadow-md transition-all flex items-center gap-1"
+            className="bg-white px-4 py-2 rounded-full text-sm font-medium shadow-sm hover:shadow-md transition-all flex items-center gap-1"
           >
             {tech.icon && <tech.icon className="w-4 h-4" />} {tech.name}
           </motion.span>

@@ -34,8 +34,8 @@ export const AchievementCard = ({ achievement }: { achievement: Achievement }) =
           <Icon className="w-6 h-6 text-primary" />
           <h3 className="text-xl font-semibold">{achievement.title}</h3>
         </div>
-        <p className="text-grey text-sm mb-1">{achievement.detail}</p>
-        <p className="text-grey text-xs">{achievement.date}</p>
+        <p className="text-grey text-base mb-1">{achievement.detail}</p>
+        <p className="text-grey text-sm">{achievement.date}</p>
       </div>
     </motion.div>
   );

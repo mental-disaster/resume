@@ -2,6 +2,7 @@ import 'server-only';
 
 import {
   careerAchievements,
+  careerCompanies,
   careerEducation,
   careerProjects,
   type CareerAchievementCore,
@@ -22,6 +23,12 @@ export type {
 const aiWorkCareerItems = aiCareer.work as PublicCareerItem[];
 const aiSupportingCareerItems = aiCareer.supporting as PublicCareerItem[];
 const agentContextByCoreId: Record<string, string> = aiCareer.agentContext;
+const employmentByCompanyId = new Map(
+  careerCompanies.map(({ id, company, position, startedAt, endedAt }) => [
+    id,
+    { company, position, startedAt, endedAt: endedAt ?? null },
+  ])
+);
 
 const toPublicCareerProject = (project: CareerProjectCore): PublicCareerItem => ({
   id: project.id,
@@ -29,6 +36,7 @@ const toPublicCareerProject = (project: CareerProjectCore): PublicCareerItem => 
   visibility: project.visibility,
   sourceType: project.sourceType,
   resumePlacement: project.resumePlacement,
+  employment: employmentByCompanyId.get(project.companyId),
   category: project.category,
   kind: project.kind,
   summary: project.summary,

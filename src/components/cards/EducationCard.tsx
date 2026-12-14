@@ -18,8 +18,8 @@ export const EducationCard = ({ education }: { education: Education }) => {
         <Icon className="w-6 h-6 text-primary" />
         <h3 className="text-xl font-semibold">{education.institution}</h3>
       </div>
-      <p className="text-grey text-sm mb-1">{education.activity}</p>
-      <p className="text-grey text-xs">{education.period}</p>
+      <p className="text-grey text-base mb-1">{education.activity}</p>
+      <p className="text-grey text-sm">{education.period}</p>
     </motion.div>
   );
 

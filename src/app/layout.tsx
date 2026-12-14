@@ -17,7 +17,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko">
-      <body className="antialiased">
+      <body className="antialiased print:!static">
         <MotionConfig reducedMotion="user">
           <ReactLenis root>{children}</ReactLenis>
           <FloatingButton />

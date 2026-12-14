@@ -20,7 +20,9 @@ export const experience: Experience[] = careerCompanies.map(company => ({
   ...(company.endedAt ? { endedAt: company.endedAt } : {}),
   icon: IconBrowser,
   projects: careerProjects
-    .filter(project => project.companyId === company.id)
+    .filter(
+      project => project.companyId === company.id && project.resumePlacement === 'summary_visible'
+    )
     .map(project => ({
       title: project.title,
       description: project.resumeDescription,

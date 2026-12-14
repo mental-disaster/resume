@@ -5,6 +5,7 @@ import { IconX } from '@tabler/icons-react';
 import { PrimaryBadge } from '@/components/badges/PrimaryBadge';
 import { ShadowBadge } from '@/components/badges/ShadowBadge';
 import { SuccessBadge } from '@/components/badges/SuccessBadge';
+import { ProjectDetails } from '@/components/common/ProjectDetails';
 import { Utils } from '@/components/common/Utils';
 import { useEffect, useId, useRef } from 'react';
 
@@ -83,7 +84,7 @@ export const ExperienceModal = ({
   return (
     <div
       onClick={handleBackgroundClick}
-      className="fixed inset-0 bg-black/50 flex items-center justify-center z-50"
+      className="fixed inset-0 bg-black/50 flex items-center justify-center z-[60]"
       data-lenis-prevent
     >
       <div
@@ -92,10 +93,10 @@ export const ExperienceModal = ({
         aria-modal="true"
         aria-labelledby={titleId}
         tabIndex={-1}
-        className="bg-white rounded-xl shadow-xl max-w-4xl w-full max-h-[100vh] sm:max-h-[90vh] flex flex-col focus:outline-none"
+        className="bg-white rounded-xl shadow-xl max-w-4xl w-full max-h-[100dvh] sm:max-h-[90vh] flex flex-col focus:outline-none"
       >
         <div className="flex justify-between items-center px-6 py-4">
-          <h2 id={titleId} className="text-xl font-bold">
+          <h2 id={titleId} className="text-[1.375rem] leading-8 font-bold">
             {exp.company}
           </h2>
           <button
@@ -108,59 +109,35 @@ export const ExperienceModal = ({
         </div>
 
         <div className="px-6 pb-6 overflow-y-auto flex-1">
-          <p className="text-dark text-lg font-semibold mb-2 flex items-center">
+          <p className="text-dark text-lg font-semibold mb-2 flex flex-wrap items-center gap-y-1">
             {exp.position}
             {exp.endedAt ? '' : <PrimaryBadge className="ml-1" label={'재직중'} />}
             {duration && <SuccessBadge className="ml-1" label={duration} />}
           </p>
-          <p className="text-grey/50 mb-4">
+          <p className="text-grey mb-4">
             {exp.startedAt} - {exp.endedAt ? exp.endedAt : '현재'}
           </p>
-          <p className="leading-relaxed mb-4">{exp.description}</p>
+          {exp.description && <p className="leading-relaxed mb-4">{exp.description}</p>}
 
           <div className="flex flex-wrap gap-1 mb-4">
             {exp.keywords.map((keyword, idx) => (
-              <ShadowBadge key={idx} className="text-xs" label={keyword} />
+              <ShadowBadge key={idx} label={keyword} />
             ))}
           </div>
 
           {/* 프로젝트 목록 */}
           {exp.projects.length > 0 && (
             <div className="mt-6">
-              <h3 className="text-lg font-semibold mb-4">주요 프로젝트</h3>
+              <h3 className="text-xl font-semibold mb-4">주요 프로젝트</h3>
               <div className="space-y-4">
                 {exp.projects.map((project, idx) => (
                   <div key={idx} className="bg-gray-50 rounded-lg p-4">
-                    <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-2">
-                      <h4 className="text-base font-semibold">{project.title}</h4>
-                      <span className="text-xs whitespace-nowrap">
-                        {project.startedAt} - {project.endedAt || '진행중'}
-                      </span>
-                    </div>
-
-                    <p className="text-sm mb-2 text-grey leading-relaxed">
-                      {project.position ? `${project.position} - ` : ''}
-                      {project.description}
-                    </p>
-
-                    {/* 세부사항 */}
-                    {project.details && project.details.length > 0 && (
-                      <ul className="text-sm space-y-1 mb-3">
-                        {project.details.map((detail, detailIdx) => (
-                          <li key={detailIdx} className="flex items-start">
-                            <span className="mr-2 mt-1">•</span>
-                            <span className="leading-relaxed">{detail}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-
-                    {/* 기술스택 */}
-                    <div className="flex flex-wrap gap-1.5">
+                    <ProjectDetails project={project} heading="h4" />
+                    <div className="mt-3 flex flex-wrap gap-1.5">
                       {project.tech.map((tech, techIdx) => (
                         <span
                           key={techIdx}
-                          className="px-2 py-1 bg-info text-xs text-dark rounded-md font-medium"
+                          className="px-2 py-1 bg-info text-sm text-grey rounded-md font-medium"
                         >
                           {tech}
                         </span>

@@ -1,3 +1,5 @@
+import type { CareerCompanyCore } from '@/data/career/core';
+
 export type PublicCareerVisibility = 'featured' | 'supporting' | 'archive';
 export type PublicCareerSourceType = 'resume' | 'public_detail' | 'owner_provided';
 export type PublicCareerResumePlacement = 'summary_visible' | 'additional_detail';
@@ -8,6 +10,7 @@ export interface PublicCareerItem {
   visibility: PublicCareerVisibility;
   sourceType: PublicCareerSourceType;
   resumePlacement?: PublicCareerResumePlacement;
+  employment?: Pick<CareerCompanyCore, 'company' | 'position' | 'startedAt' | 'endedAt'>;
   category: string;
   kind?: string;
   summary: string;

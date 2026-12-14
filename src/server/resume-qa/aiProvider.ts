@@ -32,6 +32,13 @@ const SOURCE_LABEL_BY_TYPE: Record<PublicCareerSourceType, ResumeQaSourceLabel> 
   owner_provided: '추가 제공 이력 데이터',
 };
 
+const getSourceLabel = (item: PublicCareerItem): ResumeQaSourceLabel => {
+  if (item.sourceType === 'owner_provided') return SOURCE_LABEL_BY_TYPE.owner_provided;
+  if (item.resumePlacement === 'summary_visible') return SOURCE_LABEL_BY_TYPE.resume;
+  if (item.resumePlacement === 'additional_detail') return SOURCE_LABEL_BY_TYPE.public_detail;
+  return SOURCE_LABEL_BY_TYPE[item.sourceType];
+};
+
 const modelOutputSchema = {
   type: 'object',
   properties: {
@@ -135,6 +142,7 @@ const serializeCareerDataForPrompt = () =>
       visibility: item.visibility,
       sourceType: item.sourceType,
       resumePlacement: item.resumePlacement,
+      employment: item.employment,
       kind: item.kind,
       sourceUrl: item.sourceUrl,
       sourceDescription: item.sourceDescription,
@@ -276,7 +284,7 @@ const mapModelOutputToApiResponse = (modelOutput: ResumeQaModelOutput): ResumeQa
     .slice(0, RESUME_QA_MAX_SOURCES)
     .map(item => ({
       id: item.id,
-      label: SOURCE_LABEL_BY_TYPE[item.sourceType],
+      label: getSourceLabel(item),
       title: item.title,
       ...(item.kind ? { kind: item.kind } : {}),
       ...(item.sourceUrl ? { sourceUrl: item.sourceUrl } : {}),

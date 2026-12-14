@@ -12,7 +12,7 @@ export default function Header() {
           <p className="mt-1 text-lg font-semibold text-slate-700 sm:text-xl print:text-base sm:print:text-lg">
             {heroData.title}
           </p>
-          <p className="mt-2 max-w-2xl text-base print:text-sm leading-6 text-slate-600">
+          <p className="mt-2 max-w-2xl text-base print:text-sm/6 text-slate-600">
             {heroData.description}
           </p>
         </div>

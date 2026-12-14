@@ -1,7 +1,9 @@
 import { careerSkillGroups } from '@/data/career/core';
 import {
   IconBrandDocker,
+  IconBrandNextjs,
   IconBrandReact,
+  IconDatabase,
   IconDeviceDesktop,
   IconInfinity,
   IconSettings,
@@ -23,12 +25,14 @@ export interface Technologies {
 const SKILL_CATEGORY_ICON_BY_NAME: Record<string, React.ElementType> = {
   frontend: IconDeviceDesktop,
   backend: IconSettings,
+  database: IconDatabase,
   devops: IconInfinity,
 };
 
 const TECH_ICON_BY_NAME: Record<string, React.ElementType | undefined> = {
   Docker: IconBrandDocker,
   Git: IconBrandGit,
+  'Next.js': IconBrandNextjs,
   React: IconBrandReact,
   TypeScript: IconBrandTypescript,
 };
