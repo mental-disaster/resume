@@ -25,11 +25,13 @@ export function ProjectDetails({ project, heading: Heading }: ProjectDetailsProp
       </div>
 
       {project.description && (
-        <p className="mt-2 text-base print:text-sm/6 text-slate-700">{project.description}</p>
+        <p className="mt-2 text-base print:text-sm print:leading-normal text-slate-700">
+          {project.description}
+        </p>
       )}
 
       {project.details && project.details.length > 0 && (
-        <ul className="mt-2 list-disc space-y-1.5 pl-4 text-base print:space-y-0.5 print:text-sm/6 text-slate-700 marker:text-slate-400">
+        <ul className="mt-2 list-disc space-y-1.5 pl-4 text-base print:space-y-0.5 print:text-sm print:leading-normal text-slate-700 marker:text-slate-400">
           {project.details.map((detail, index) => (
             <li key={index}>{detail}</li>
           ))}
@@ -37,9 +39,9 @@ export function ProjectDetails({ project, heading: Heading }: ProjectDetailsProp
       )}
 
       {project.achievements && project.achievements.length > 0 && (
-        <div className="mt-3 print:break-inside-avoid">
+        <div className="mt-3 print:mt-2 print:break-inside-avoid">
           <p className="text-sm print:text-xs font-bold text-slate-500">주요 성과</p>
-          <ul className="mt-1 list-disc space-y-1 pl-4 text-base print:text-sm/6 text-slate-900 marker:text-slate-400">
+          <ul className="mt-1 list-disc space-y-1 pl-4 text-base print:text-sm print:leading-normal text-slate-900 marker:text-slate-400">
             {project.achievements.map((achievement, index) => (
               <li key={index}>{achievement}</li>
             ))}

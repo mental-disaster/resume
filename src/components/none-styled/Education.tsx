@@ -3,7 +3,7 @@ import { SECTION_TITLE_CLASS } from '@/components/none-styled/styles';
 
 export default function Education() {
   return (
-    <section>
+    <section className="print:break-inside-avoid">
       <h3 className={SECTION_TITLE_CLASS}>학력 및 활동</h3>
       <div className="space-y-3">
         {education.map((edu, index) => (

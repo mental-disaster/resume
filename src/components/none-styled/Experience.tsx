@@ -28,7 +28,10 @@ export default function Experience() {
           {exp.projects.length > 0 && (
             <div className="space-y-5">
               {exp.projects.map((project, idx) => (
-                <article key={idx} className="border-l border-slate-200 pl-4">
+                <article
+                  key={idx}
+                  className="border-l border-slate-200 pl-4 print:break-inside-avoid"
+                >
                   <ProjectDetails project={project} heading="h5" />
                   <p className="mt-2 text-sm print:text-xs/5 print:break-before-avoid text-slate-500">
                     사용 기술: {project.tech.join(', ')}
