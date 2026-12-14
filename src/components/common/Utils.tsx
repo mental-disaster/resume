@@ -7,7 +7,8 @@ function diffInMonths(startedAt: string, endedAt: string | undefined, now: Date)
     ? endedAt.split('.').map(Number)
     : [now.getFullYear(), now.getMonth() + 1];
 
-  return (endYear - startYear) * 12 + (endMonth - startMonth);
+  // 퇴사 월은 재직 기간에 포함하고, 재직 중인 경우 아직 끝나지 않은 이번 달은 제외한다.
+  return (endYear - startYear) * 12 + (endMonth - startMonth) + (endedAt ? 1 : 0);
 }
 
 function formatMonths(totalMonths: number): string {
