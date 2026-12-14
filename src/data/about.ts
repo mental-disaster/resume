@@ -14,8 +14,9 @@ export interface Experience {
 
 export interface AboutData {
   title: string;
+  summary: string;
   description: string[];
-  strengths: string[];
+  strengths: { label: string; detail: string }[];
   education: Education;
   experience: Experience;
 }

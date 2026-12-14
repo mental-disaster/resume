@@ -7,7 +7,7 @@ export interface HeroData {
 
 export const heroData: HeroData = {
   name: '임경훈',
-  title: 'Full Stack Developer',
-  description: '현실의 불편함을 개발로 해결하며, 스스로 문제를 발견하고 개선하는 개발자입니다.',
+  title: 'Backend Developer',
+  description: 'Java와 Spring을 중심으로 헬스케어 서비스와 공공 시스템을 개발·운영해 왔습니다.',
   profileImage: '/images/profile.png',
 };

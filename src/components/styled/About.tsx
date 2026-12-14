@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { aboutData } from '@/data/about';
+import { CoreStrengths } from '@/components/common/CoreStrengths';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 
 export default function About() {
@@ -15,12 +16,16 @@ export default function About() {
         </motion.h2>
         <motion.div ref={ref} {...reveal({ delay: 0.2 })} className="max-w-3xl mx-auto">
           <div className="text-grey text-lg mb-6 space-y-4">
+            <p className="leading-7 break-keep">{aboutData.summary}</p>
             {aboutData.description.map((paragraph, index) => (
               <p key={index} className="leading-7 break-words whitespace-pre-line">
                 {paragraph}
               </p>
             ))}
           </div>
+
+          <h3 className="text-xl font-bold mb-3">핵심 역량</h3>
+          <CoreStrengths />
 
           <div className="grid grid-cols-2 gap-4 mt-8">
             <motion.a

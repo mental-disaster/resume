@@ -4,10 +4,11 @@ import './globals.css';
 import { MotionConfig } from 'framer-motion';
 import { ReactLenis } from 'lenis/react';
 import FloatingButton from '@/components/common/FloatingButton';
+import { heroData } from '@/data/hero';
 
 export const metadata: Metadata = {
-  title: "HELLO I'M LIM GYEONGHUN",
-  description: 'Who is Lim Gyeonghun?',
+  title: `${heroData.name} | ${heroData.title} 이력서`,
+  description: heroData.description,
 };
 
 export default function RootLayout({
