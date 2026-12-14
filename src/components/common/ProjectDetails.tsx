@@ -8,7 +8,7 @@ type ProjectDetailsProps = {
 export function ProjectDetails({ project, heading: Heading }: ProjectDetailsProps) {
   return (
     <>
-      <div className="grid gap-1 sm:grid-cols-[1fr_auto] sm:items-start sm:gap-4 print:break-after-avoid">
+      <div className="grid gap-1 sm:grid-cols-[1fr_auto] sm:items-start sm:gap-4 print:break-inside-avoid print:break-after-avoid">
         <div>
           <Heading className="text-lg print:text-sm font-bold text-slate-950">
             {project.title}
@@ -29,7 +29,7 @@ export function ProjectDetails({ project, heading: Heading }: ProjectDetailsProp
       )}
 
       {project.details && project.details.length > 0 && (
-        <ul className="mt-2 list-disc space-y-1.5 pl-4 text-base print:text-sm/6 text-slate-700 marker:text-slate-400">
+        <ul className="mt-2 list-disc space-y-1.5 pl-4 text-base print:space-y-0.5 print:text-sm/6 text-slate-700 marker:text-slate-400">
           {project.details.map((detail, index) => (
             <li key={index}>{detail}</li>
           ))}
