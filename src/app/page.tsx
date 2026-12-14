@@ -8,7 +8,7 @@ import Skills from '@/components/none-styled/Skills';
 export default function Home() {
   return (
     <div className="min-h-screen bg-white py-5 text-slate-900 sm:bg-slate-100 sm:py-8 print:bg-white print:py-0">
-      <div className="mx-auto max-w-3xl bg-white sm:border sm:border-slate-200 print:border-0">
+      <div className="mx-auto max-w-4xl print:max-w-3xl bg-white sm:border sm:border-slate-200 print:border-0">
         <div className="px-5 py-6 sm:px-8 sm:py-9 print:p-0">
           <Header />
 

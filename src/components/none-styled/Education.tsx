@@ -9,10 +9,14 @@ export default function Education() {
         {education.map((edu, index) => (
           <article key={index} className="grid gap-1 sm:grid-cols-[1fr_auto] sm:gap-4">
             <div>
-              <h4 className="text-sm font-bold text-slate-950">{edu.institution}</h4>
-              <p className="text-sm leading-6 text-slate-700">{edu.activity}</p>
+              <h4 className="text-base print:text-sm font-bold text-slate-950">
+                {edu.institution}
+              </h4>
+              <p className="text-base print:text-sm leading-6 text-slate-700">{edu.activity}</p>
             </div>
-            <span className="text-sm text-slate-500 sm:text-right">{edu.period}</span>
+            <span className="text-base print:text-sm text-slate-500 sm:text-right">
+              {edu.period}
+            </span>
           </article>
         ))}
       </div>
