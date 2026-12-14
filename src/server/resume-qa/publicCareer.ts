@@ -4,7 +4,9 @@ import {
   careerAchievements,
   careerCompanies,
   careerEducation,
+  careerProfile,
   careerProjects,
+  careerSkillGroups,
   type CareerAchievementCore,
   type CareerEducationCore,
   type CareerProjectCore,
@@ -22,6 +24,7 @@ export type {
 
 const aiWorkCareerItems = aiCareer.work as PublicCareerItem[];
 const aiSupportingCareerItems = aiCareer.supporting as PublicCareerItem[];
+const additionalDetailsByProjectId: Record<string, string[]> = aiCareer.projectDetails;
 const agentContextByCoreId: Record<string, string> = aiCareer.agentContext;
 const employmentByCompanyId = new Map(
   careerCompanies.map(({ id, company, position, startedAt, endedAt }) => [
@@ -29,6 +32,28 @@ const employmentByCompanyId = new Map(
     { company, position, startedAt, endedAt: endedAt ?? null },
   ])
 );
+
+const profileOverview: PublicCareerItem = {
+  id: 'profile.overview',
+  title: '자기소개 및 핵심 역량',
+  visibility: 'featured',
+  sourceType: 'resume',
+  category: 'profile',
+  summary: careerProfile.summary,
+  details: [
+    ...careerProfile.description,
+    ...careerProfile.strengths.map(({ label, detail }) => `${label} · ${detail}`),
+  ],
+  skills: careerSkillGroups.flatMap(group => group.tech),
+  keywords: [
+    '자기소개',
+    '핵심 역량',
+    '기술 스택',
+    ...careerProfile.strengths.map(item => item.label),
+  ],
+  role: careerProfile.experience.position,
+  countsAsCareerPeriod: false,
+};
 
 const toPublicCareerProject = (project: CareerProjectCore): PublicCareerItem => ({
   id: project.id,
@@ -40,7 +65,11 @@ const toPublicCareerProject = (project: CareerProjectCore): PublicCareerItem => 
   category: project.category,
   kind: project.kind,
   summary: project.summary,
-  details: [...project.details, ...project.achievements],
+  details: [
+    ...project.details,
+    ...project.achievements,
+    ...(additionalDetailsByProjectId[project.id] ?? []),
+  ],
   agentContext: agentContextByCoreId[project.id],
   skills: project.skills,
   keywords: project.keywords,
@@ -93,6 +122,7 @@ const byRecency = (a: PublicCareerItem, b: PublicCareerItem) =>
   (b.startDate ?? '').localeCompare(a.startDate ?? '');
 
 export const publicCareer: PublicCareerItem[] = [
+  profileOverview,
   ...[...careerProjects.map(toPublicCareerProject), ...aiWorkCareerItems].sort(byRecency),
   ...careerEducation.map(toPublicCareerEducation),
   ...careerAchievements.map(toPublicCareerAchievement),
